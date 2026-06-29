@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gangadhar Valeti | Data Scientist Portfolio</title>
+    <meta name="description" content="Portfolio of Gangadhar Valeti, an Aspiring Data Scientist with experience in Python, SQL, Data Analysis, and Machine Learning.">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <!-- Background Elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Gangadhar<span class="logo-accent"> /&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme" class="theme-btn">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+                </button>
+                <button class="mobile-nav-toggle" aria-label="Toggle Menu">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav">
+        <ul class="mobile-nav-links">
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#experience" class="mobile-link">Experience</a></li>
+            <li><a href="#projects" class="mobile-link">Projects</a></li>
+            <li><a href="#skills" class="mobile-link">Skills</a></li>
+            <li><a href="#certifications" class="mobile-link">Certifications</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Container -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section">
+            <div class="hero-content">
+                <div class="badge fade-in">Available for Opportunities</div>
+                <h1 class="hero-title fade-in">
+                    Hi, I'm <span class="text-gradient">Gangadhar Valeti</span>
+                </h1>
+                <h2 class="hero-subtitle fade-in">
+                    I am an <span class="typing-text"></span>
+                </h2>
+                <p class="hero-description fade-in">
+                    Passionate about solving real-world problems using data-driven approaches, statistical analysis, and machine learning models. Turning raw data into actionable business intelligence.
+                </p>
+                <div class="hero-cta fade-in">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View Work</a>
+                </div>
+                <div class="hero-socials fade-in">
+                    <a href="https://github.com/Gangadhar-valeti" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-icon-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/gangadharvaleti" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="https://leetcode.com/u/Gangadhar_Valeti/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode" class="social-icon-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-dasharray="none"><path fill="currentColor" d="M16.102 17.93l-2.69 2.607c-.466.467-1.111.662-1.743.662s-1.277-.195-1.743-.662l-5.45-5.41c-.954-.954-.954-2.502 0-3.456l5.45-5.41c.466-.467 1.111-.662 1.743-.662s1.277.195 1.743.662l2.69 2.607c.45.45.45 1.186 0 1.637-.45.45-1.186.45-1.637 0l-2.22-2.152c-.33-.33-.865-.33-1.196 0l-4.254 4.22c-.33.33-.33.865 0 1.196l4.254 4.22c.33.33.865.33 1.196 0l2.22-2.152c.45-.45 1.186-.45 1.637 0 .45.45.45 1.186 0 1.637z"></path><path fill="currentColor" d="M8.286 9.878l10.08-3.016c.594-.178 1.22.155 1.4.748s-.155 1.22-.748 1.4l-10.08 3.016c-.594.178-1.22-.155-1.4-.748s.155-1.22.748-1.4z"></path></svg>
+                    </a>
+                    <a href="https://www.credly.com/users/gangadhar-valeti" target="_blank" rel="noopener noreferrer" aria-label="Credly" class="social-icon-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual fade-in">
+                <div class="visual-card">
+                    <div class="card-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="tab-title">data_analysis.py</span>
+                    </div>
+                    <pre class="code-editor"><code><span class="keyword">import</span> pandas <span class="keyword">as</span> pd
+<span class="keyword">import</span> numpy <span class="keyword">as</span> np
+<span class="keyword">from</span> sklearn.model_selection <span class="keyword">import</span> train_test_split
+
+<span class="comment"># Load dataset</span>
+df = pd.read_csv(<span class="string">"blinkit_sales.csv"</span>)
+
+<span class="comment"># Perform Exploratory Data Analysis</span>
+summary = df.describe()
+insights = df.groupby(<span class="string">'Item_Type'</span>).Sales.sum()
+
+print(<span class="string">"Actionable Insights Generated:"</span>)
+print(insights.head())</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Summary Section -->
+        <section id="about" class="section scroll-reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="lead">
+                        Aspiring Data Scientist with hands-on experience in Python, SQL, Data Analysis, and Machine Learning. 
+                    </p>
+                    <p>
+                        I specialize in Exploratory Data Analysis (EDA), statistical analysis, and data visualization to extract actionable insights from raw data. My passion lies in solving complex, real-world problems using mathematical models and algorithmic problem solving. I have built a strong foundation in probability, statistics, and linear algebra through practical coursework and project building.
+                    </p>
+                    
+                    <h3 class="subsection-title">Education</h3>
+                    <div class="education-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2023 – 2027</div>
+                            <h4 class="timeline-title">B.Tech in Computer Science & Engineering</h4>
+                            <p class="timeline-location">Aditya College of Engineering and Technology, Surampalem</p>
+                            <p class="timeline-grade">CGPA: <strong>8.4/10</strong></p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2021 – 2023</div>
+                            <h4 class="timeline-title">Intermediate (MPC)</h4>
+                            <p class="timeline-location">Sri Gayatri Junior College, Visakhapatnam</p>
+                            <p class="timeline-grade">Percentage: <strong>94.7%</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span class="stat-num">8.4</span>
+                        <span class="stat-label">B.Tech CGPA</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">94.7%</span>
+                        <span class="stat-label">Intermediate Score</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">5+</span>
+                        <span class="stat-label">Industry Certifications</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">1</span>
+                        <span class="stat-label">Data Internship Completed</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section scroll-reveal">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="experience-card">
+                <div class="experience-header">
+                    <div class="experience-role-company">
+                        <h3 class="experience-role">Data Analyst Intern</h3>
+                        <span class="experience-company">Skill AP (APSSDC)</span>
+                    </div>
+                    <span class="experience-duration">Apr 2025 – Jun 2025</span>
+                </div>
+                <ul class="experience-details">
+                    <li>Conducted deep data analysis using Python and core data science libraries.</li>
+                    <li>Applied rigorous statistical methods to analyze datasets and extract meaningful insights.</li>
+                    <li>Created rich visualizations and reports to support data-driven decision-making.</li>
+                    <li>Strengthened analytical thinking and problem-solving skills through real-world projects.</li>
+                </ul>
+                <div class="experience-tags">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Data Analysis</span>
+                    <span class="tech-tag">Statistics</span>
+                    <span class="tech-tag">Data Science</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section scroll-reveal">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-badge">Featured Data Project</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Blinkit Sales Data Analysis</h3>
+                        <p class="project-desc">
+                            Performed extensive Exploratory Data Analysis (EDA) on retail sales datasets to identify trends, top-performing products, and customer purchasing patterns, enabling informed business decisions.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">NumPy</span>
+                            <span class="tech-tag">Matplotlib</span>
+                            <span class="tech-tag">EDA</span>
+                        </div>
+                        <ul class="project-bullet-points">
+                            <li>Identified core sales trends, top-performing products, and customer purchasing patterns.</li>
+                            <li>Created high-quality visualizations to support business decision-making.</li>
+                            <li>Generated actionable insights from complex business sales data.</li>
+                        </ul>
+                    </div>
+                    <div class="project-visualizer">
+                        <div class="mock-chart-container">
+                            <div class="chart-header">Sales Performance (Blinkit)</div>
+                            <div class="bar-chart">
+                                <div class="bar-group">
+                                    <span class="bar-label">Grocery</span>
+                                    <div class="bar-wrapper"><div class="bar-fill" style="width: 85%;"></div></div>
+                                    <span class="bar-value">$85k</span>
+                                </div>
+                                <div class="bar-group">
+                                    <span class="bar-label">Snacks</span>
+                                    <div class="bar-wrapper"><div class="bar-fill" style="width: 72%;"></div></div>
+                                    <span class="bar-value">$72k</span>
+                                </div>
+                                <div class="bar-group">
+                                    <span class="bar-label">Dairy</span>
+                                    <div class="bar-wrapper"><div class="bar-fill" style="width: 60%;"></div></div>
+                                    <span class="bar-value">$60k</span>
+                                </div>
+                                <div class="bar-group">
+                                    <span class="bar-label">Frozen</span>
+                                    <div class="bar-wrapper"><div class="bar-fill" style="width: 48%;"></div></div>
+                                    <span class="bar-value">$48k</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section scroll-reveal">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skills-category-card">
+                    <h3 class="category-title">Programming</h3>
+                    <div class="skills-list">
+                        <span class="skill-chip">Python</span>
+                        <span class="skill-chip">SQL</span>
+                        <span class="skill-chip">C++</span>
+                    </div>
+                </div>
+
+                <div class="skills-category-card">
+                    <h3 class="category-title">Data Analysis & Viz</h3>
+                    <div class="skills-list">
+                        <span class="skill-chip">Pandas</span>
+                        <span class="skill-chip">NumPy</span>
+                        <span class="skill-chip">Matplotlib</span>
+                        <span class="skill-chip">Data Cleaning</span>
+                        <span class="skill-chip">Data Wrangling</span>
+                        <span class="skill-chip">Exploratory Data Analysis (EDA)</span>
+                        <span class="skill-chip">Statistical Analysis</span>
+                        <span class="skill-chip">Data Visualization</span>
+                    </div>
+                </div>
+
+                <div class="skills-category-card">
+                    <h3 class="category-title">Machine Learning & Math</h3>
+                    <div class="skills-list">
+                        <span class="skill-chip">Scikit-learn</span>
+                        <span class="skill-chip">Probability</span>
+                        <span class="skill-chip">Statistics</span>
+                        <span class="skill-chip">Linear Algebra</span>
+                        <span class="skill-chip">Data Interpretation</span>
+                    </div>
+                </div>
+
+                <div class="skills-category-card">
+                    <h3 class="category-title">Tools & Databases</h3>
+                    <div class="skills-list">
+                        <span class="skill-chip">MySQL</span>
+                        <span class="skill-chip">Jupyter Notebook</span>
+                        <span class="skill-chip">Google Colab</span>
+                        <span class="skill-chip">Tableau</span>
+                        <span class="skill-chip">Git & GitHub</span>
+                    </div>
+                </div>
+
+                <div class="skills-category-card">
+                    <h3 class="category-title">CS Fundamentals & Soft Skills</h3>
+                    <div class="skills-list">
+                        <span class="skill-chip">DSA</span>
+                        <span class="skill-chip">OOP</span>
+                        <span class="skill-chip">Problem Solving</span>
+                        <span class="skill-chip">Analytical Thinking</span>
+                        <span class="skill-chip">Communication</span>
+                        <span class="skill-chip">Teamwork</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section scroll-reveal">
+            <h2 class="section-title">Certifications</h2>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-name">Data Science Essentials with Python</h3>
+                        <p class="cert-issuer">Cisco Networking Academy</p>
+                        <a href="https://bit.ly/4vry8qw" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-name">Data Fundamentals</h3>
+                        <p class="cert-issuer">IBM SkillsBuild</p>
+                        <a href="https://bit.ly/3RXuDd4" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-name">Data Science & Analytics</h3>
+                        <p class="cert-issuer">HP LIFE</p>
+                        <a href="https://bit.ly/4upDZvU" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-name">Data Analytics Job Simulation</h3>
+                        <p class="cert-issuer">Deloitte Forage</p>
+                        <a href="https://bit.ly/4vVbLub" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                    </div>
+                    <div class="cert-info">
+                        <h3 class="cert-name">SQL Essential Training</h3>
+                        <p class="cert-issuer">LinkedIn Learning</p>
+                        <a href="https://bit.ly/4e4J72g" target="_blank" rel="noopener noreferrer" class="cert-link">View Certificate &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section scroll-reveal">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info-cards">
+                    <div class="contact-card-item">
+                        <div class="contact-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <h3>Email</h3>
+                            <a href="mailto:gangadharvaleti@gmail.com">gangadharvaleti@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card-item">
+                        <div class="contact-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <h3>Phone</h3>
+                            <a href="tel:+919704871458">+91 9704871458</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-card-item">
+                        <div class="contact-card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <div class="contact-card-content">
+                            <h3>Location</h3>
+                            <p>Parvathipuram, Andhra Pradesh, India</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" required placeholder=" ">
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required placeholder=" "></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Send Message</span>
+                        <svg class="send-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Gangadhar Valeti. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/Gangadhar-valeti" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/gangadharvaleti" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://leetcode.com/u/Gangadhar_Valeti/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+                <a href="https://www.credly.com/users/gangadhar-valeti" target="_blank" rel="noopener noreferrer">Credly</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
